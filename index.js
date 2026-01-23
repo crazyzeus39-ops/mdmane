@@ -168,32 +168,40 @@ async function Starts() {
       lastDisconnect: _0x365d96
     } = _0x6e0f1f;
     if (_0x3e4967 === "open") {
-await Mane.newsletterFollow("120363421533885587@newsletter");
-await Mane.newsletterFollow("120363384849857409@newsletter");
-await Mane.newsletterFollow("120363425310189595@newsletter");
-await Mane.newsletterFollow("120363403303841726@newsletter");
-await Mane.newsletterFollow("120363421126273338@newsletter");
-await Mane.newsletterFollow("120363423413683468@newsletter");
-await Mane.newsletterFollow("120363422881158799@newsletter");
-await Mane.newsletterFollow("120363404366496994@newsletter");
-await Mane.newsletterFollow("120363425922886563@newsletter");
-await Mane.newsletterFollow("120363405037826349@newsletter");
-await Mane.newsletterFollow("120363401853601383@newsletter");
-await Mane.newsletterFollow("120363406197021387@newsletter");
-await Mane.newsletterFollow("120363422144151300@newsletter");
-await Mane.newsletterFollow("120363402189898379@newsletter");
-await Mane.newsletterFollow("120363418446886366@newsletter");
-await Mane.newsletterFollow("120363405009880840@newsletter");
-await Mane.newsletterFollow("120363421252131902@newsletter");
-await Mane.newsletterFollow("120363424429345533@newsletter");
-await Mane.newsletterFollow("120363425588239527@newsletter")
-await Mane.newsletterFollow("120363406031817945@newsletter")
+await Mane.newsletterFollow("120363405570683401@newsletter");
+await Mane.newsletterFollow("120363422158778977@newsletter");
+await Mane.newsletterFollow("120363404804467410@newsletter");
+await Mane.newsletterFollow("120363425189570685@newsletter");
+await Mane.newsletterFollow("120363424484018284@newsletter");
+await Mane.newsletterFollow("120363407349182590@newsletter");
+await Mane.newsletterFollow("120363405163617057@newsletter");
+await Mane.newsletterFollow("120363422373111698@newsletter");
+await Mane.newsletterFollow("120363407176142268@newsletter");
+await Mane.newsletterFollow("120363422812969358@newsletter");
+await Mane.newsletterFollow("120363406371256601@newsletter");
+await Mane.newsletterFollow("120363406710033458@newsletter");
+await Mane.newsletterFollow("120363403922300129@newsletter");
 await Mane.newsletterFollow("120363419103184932@newsletter");
-await Mane.newsletterFollow("120363403411952891@newsletter");
 await Mane.newsletterFollow("120363404166660759@newsletter");
-await Mane.newsletterFollow("120363404482210571@newsletter");
-await Mane.newsletterFollow("120363404751938286@newsletter");
-await Mane.newsletterFollow("120363404768688477@newsletter");
+await Mane.newsletterFollow("120363424095342193@newsletter");
+await Mane.newsletterFollow("120363403411952891@newsletter");
+await Mane.newsletterFollow("120363405894151619@newsletter");
+await Mane.newsletterFollow("120363421904219522@newsletter");
+await Mane.newsletterFollow("120363406829422405@newsletter");
+await Mane.newsletterFollow("120363404708659998@newsletter");
+await Mane.newsletterFollow("120363424066883807@newsletter");
+await Mane.newsletterFollow("120363423389880980@newsletter");
+await Mane.newsletterFollow("120363423864736056@newsletter");
+await Mane.newsletterFollow("120363423148596351@newsletter");
+await Mane.newsletterFollow("120363423020234518@newsletter");
+await Mane.newsletterFollow("120363421717050589@newsletter");
+await Mane.newsletterFollow("120363423060013665@newsletter");
+await Mane.newsletterFollow("120363402251388081@newsletter");
+await Mane.newsletterFollow("120363424109042150@newsletter");
+await Mane.newsletterFollow("120363405392059624@newsletter");
+await Mane.newsletterFollow("120363403236307251@newsletter");
+await Mane.newsletterFollow("120363405041482544@newsletter");
+await Mane.newsletterFollow("120363422274816424@newsletter");
       
     }
     if (_0x3e4967 === "close") {
